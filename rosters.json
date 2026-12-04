@@ -1,8 +1,9 @@
 {
- "fetched": "2026-12-03T07:17:57.218204+00:00",
+ "fetched": "2026-12-04T06:50:24.143502+00:00",
  "players": {
   "369": "TES",
   "ACKERMAN": "LOS",
+  "AETHER": "T1",
   "ALVARO": "MKOI",
   "APA": "C9",
   "ASSUM": "IG",
@@ -28,6 +29,7 @@
   "COURAGE": "GEN",
   "CRACKER": "HLE",
   "CREME": "TES",
+  "CROW": "T1",
   "CURSE": "LOS",
   "CYPHER": "T1",
   "DELIGHT": "HLE",
@@ -111,6 +113,7 @@
   "SIWOO": "DK",
   "SKEWMOND": "G2",
   "SMASH": "DK",
+  "SOLBON": "T1",
   "SOLID": "DK",
   "STAR": "HLE",
   "STARHIDE": "LYON",
